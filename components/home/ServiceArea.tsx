@@ -50,7 +50,7 @@ export default function ServiceArea() {
           </p>
           <span className="area-phone">
             <MapPin size={19} strokeWidth={1.2} />
-            Serving Brampton & the GTA
+            Serving the GTA & Nearby Areas
           </span>
           <Button>Discuss your project</Button>
         </div>

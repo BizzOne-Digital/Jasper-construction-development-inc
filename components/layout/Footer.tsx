@@ -22,12 +22,12 @@ export default function Footer() {
           </a>
           <span>
             <MapPin />
-            Serving Brampton & the GTA
+            Serving the GTA & Nearby Areas
           </span>
         </div>
         <div className="footer-bottom">
           <span>
-            ? {new Date().getFullYear()} Jasper Construction & Development Inc.
+            © {new Date().getFullYear()} Jasper Construction & Development Inc.
           </span>
           <span>Thoughtfully built. Personally considered.</span>
         </div>

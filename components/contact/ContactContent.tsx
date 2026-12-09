@@ -5,16 +5,16 @@ export default function ContactContent() {
   return (
     <>
       <section className="contact-intro section-pad">
-        <p className="eyebrow">LET?S START WITH A CONVERSATION</p>
+        <p className="eyebrow">LET’S START WITH A CONVERSATION</p>
         <h1>
-          Let?s talk about
+          Let’s talk about
           <br />
           <em>your renovation.</em>
         </h1>
         <p>
           Big ideas, small updates, or still figuring it out.
           <br />
-          We?re here to help you explore what?s possible.
+          We’re here to help you explore what’s possible.
         </p>
       </section>
       <section className="contact-layout section-pad">
@@ -44,7 +44,7 @@ export default function ContactContent() {
           <div className="contact-method">
             <MapPin strokeWidth={1.2} />
             <span>
-              <small>OUR SERVICE AREA</small>Brampton & the Greater Toronto Area
+              <small>OUR SERVICE AREA</small>The GTA & Nearby Areas
             </span>
           </div>
           <p className="contact-invitation">
@@ -56,7 +56,7 @@ export default function ContactContent() {
         <div id="estimate" className="contact-form-panel">
           <p className="eyebrow">YOUR HOME. YOUR VISION.</p>
           <h2>Request an estimate.</h2>
-          <p>Share a few details and let?s take the first step.</p>
+          <p>Share a few details and let’s take the first step.</p>
           <EstimateForm full />
         </div>
       </section>

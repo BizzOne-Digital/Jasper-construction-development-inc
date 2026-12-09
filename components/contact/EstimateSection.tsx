@@ -5,7 +5,7 @@ export default function EstimateSection() {
       <div className="estimate-copy">
         <p className="eyebrow">GET IN TOUCH</p>
         <h2 id="estimate-title">
-          Let?s bring your
+          Let’s bring your
           <br />
           vision to life.
         </h2>

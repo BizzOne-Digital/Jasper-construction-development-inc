@@ -4,7 +4,7 @@ export default function NotFound() {
     <section className="testimonials-empty section-pad">
       <p className="eyebrow">404 / A DIFFERENT DIRECTION</p>
       <h1>
-        Let?s find your
+        Let’s find your
         <br />
         <em>way home.</em>
       </h1>

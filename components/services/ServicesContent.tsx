@@ -58,7 +58,7 @@ export default function ServicesContent() {
       ))}
       <div className="pricing-banner">
         <p className="eyebrow">A SCOPE AS INDIVIDUAL AS YOUR HOME</p>
-        <h2>Let?s find the right approach.</h2>
+        <h2>Let’s find the right approach.</h2>
         <p>{site.pricing}</p>
       </div>
       <EstimateSection />

@@ -15,7 +15,7 @@ export default function AboutContent() {
             <em>Focused on your vision.</em>
           </h1>
           <p>
-            A home is more than a place. It?s where your everyday life happens.
+            A home is more than a place. It’s where your everyday life happens.
             We help you make it work better, one thoughtful detail at a time.
           </p>
           <Button />
